@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clone App</string>
+    <string name="add_clone">Add Clone</string>
+    <string name="no_clones_title">No cloned apps yet</string>
+    <string name="no_clones_subtitle">Tap + to clone an app</string>
+    <string name="search_apps">Search apps</string>
+    <string name="installing">Installing…</string>
+    <string name="clone_number">Clone #%d</string>
+    <string name="delete_clone">Delete clone</string>
+    <string name="delete_confirm">Delete this clone? All its data will be lost.</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="location_permission_title">Location Permission Required</string>
+    <string name="location_permission_body">Cloned apps need location access to work properly. Please grant \"Allow all the time\" for background location.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="location_always_needed">Background location (\"Allow all the time\") is required for cloned apps that use location services.</string>
+    <string name="black_box_service_name">:vm_core</string>
+</resources>
